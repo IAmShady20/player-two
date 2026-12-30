@@ -1,0 +1,43 @@
+{
+  "games": [
+    {
+      "id": "drivewhere",
+      "name": "Drive Where 99",
+      "tagline": "One worn-out RV, up to four friends, and a road that keeps getting worse.",
+      "version": "0.2.0",
+      "date": "2026-12-30T01:30:00",
+      "exe": "Drive Where 99.exe",
+      "accent": "#F5A742",
+      "url": "https://github.com/IAmShady20/player-two/releases/download/drivewhere-0.2.0/Drive-Where-99-0.2.0.zip",
+      "size": 370172241,
+      "sha256": "dff48cebc78d7e0028a136983280ed45b8cef80a14d0c5735386ab26758e1905",
+      "notes": [
+        "Xbox controllers work: look, walk and drive",
+        "A settings menu, with look and steering speed, km/h or mph, and more",
+        "Play online with a five-letter room code",
+        "Whoever gets in first drives"
+      ]
+    },
+    {
+      "id": "zoomzone",
+      "name": "Zoom Zone",
+      "tagline": "Kart racing for up to four friends, with computer drivers in the other seats.",
+      "version": "0.1.0",
+      "date": "2026-12-25T15:14:00",
+      "exe": "Zoom Zone.exe",
+      "accent": "#FF6FAE",
+      "url": "https://github.com/IAmShady20/player-two/releases/download/zoomzone-0.1.0/Zoom-Zone-0.1.0.zip",
+      "size": 1008072815,
+      "sha256": "83fc32d4f44e5af436da652f91a1c2d233a51993aeb588cee0eb2374c4513c87",
+      "notes": [
+        "Two tracks: Skyblossom Canopy and Lantern Bay",
+        "Six drivers in three weight classes",
+        "Race online with a five-letter room code"
+      ]
+    }
+  ],
+  "launcher": {
+    "version": "0.1.0",
+    "page": "https://github.com/IAmShady20/player-two/releases/tag/launcher-0.1.0"
+  }
+}
