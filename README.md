@@ -6,5 +6,5 @@ Games to play with friends, on Windows 10 or 11.
 2. Open **Player Two**. Windows may show a warning, because the launcher isn't signed.
 3. Pick a game and press **Install**, then **Play**.
 
-- **Where's Route 99**: One worn-out RV, up to four friends, and a different road every time.
+- **Where's Route 99**: The highway is out there somewhere. One worn-out RV and up to four friends to find it.
 - **Zoom Zone**: Kart racing for up to four friends, with computer drivers in the other seats.
