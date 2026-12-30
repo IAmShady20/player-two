@@ -2,20 +2,21 @@
   "games": [
     {
       "id": "drivewhere",
-      "name": "Drive Where 99",
-      "tagline": "One worn-out RV, up to four friends, and a road that keeps getting worse.",
-      "version": "0.2.0",
-      "date": "2026-12-30T01:30:00",
-      "exe": "Drive Where 99.exe",
+      "name": "Where's Route 99",
+      "tagline": "One worn-out RV, up to four friends, and a different road every time.",
+      "version": "0.3.0",
+      "date": "2026-12-30T11:15:00",
+      "exe": "Where's Route 99.exe",
       "accent": "#F5A742",
-      "url": "https://github.com/IAmShady20/player-two/releases/download/drivewhere-0.2.0/Drive-Where-99-0.2.0.zip",
-      "size": 370172241,
-      "sha256": "dff48cebc78d7e0028a136983280ed45b8cef80a14d0c5735386ab26758e1905",
+      "url": "https://github.com/IAmShady20/player-two/releases/download/drivewhere-0.3.0/Wheres-Route-99-0.3.0.zip",
+      "size": 370205593,
+      "sha256": "8602466ce6bb9dd3ee567815b528da867c1939afb11cb38c269b1db9493a248e",
       "notes": [
-        "Xbox controllers work: look, walk and drive",
-        "A settings menu, with look and steering speed, km/h or mph, and more",
-        "Play online with a five-letter room code",
-        "Whoever gets in first drives"
+        "No more long freeze at the start",
+        "A different road on every trip",
+        "Pour fuel and water, and refill at pumps and barrels",
+        "Crashes break parts off. Fix it with scrap metal",
+        "Passengers can work the winch, lights and horn"
       ]
     },
     {
