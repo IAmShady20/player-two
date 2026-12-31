@@ -4,19 +4,19 @@
       "id": "drivewhere",
       "name": "Where's Route 99",
       "tagline": "The highway is out there somewhere. One worn-out RV and up to four friends to find it.",
-      "version": "0.4.0",
-      "date": "2026-12-30T15:46:00",
+      "version": "0.5.0",
+      "date": "2026-12-30T19:54:00",
       "exe": "Where's Route 99.exe",
       "accent": "#F5A742",
-      "url": "https://github.com/IAmShady20/player-two/releases/download/drivewhere-0.4.0/Wheres-Route-99-0.4.0.zip",
-      "size": 371310571,
-      "sha256": "d9fbabde1cf0dd8744b4200e55b3b56e694bd5194204e54d148371c27322ff48",
+      "url": "https://github.com/IAmShady20/player-two/releases/download/drivewhere-0.5.0/Wheres-Route-99-0.5.0.zip",
+      "size": 372226839,
+      "sha256": "233fdebc3e3392de34c487eb658da248f9981412b68a704fdff4bda7f701c0e7",
       "notes": [
-        "Search for Route 99: the road splits, and notice boards tell you which way is right",
-        "Storms, nights, and roads blocked by trees and rocks",
-        "Nails, mud and stops are somewhere else on every trip",
-        "The RV stays put on hills until you drive",
-        "A flashlight for the dark"
+        "Passengers have jobs: read the map, tune the radio, hold the cargo",
+        "A paper map you all share: clues are written on it and you circle the way to take",
+        "A radio with two music stations and a road report that warns what is ahead",
+        "Cargo works loose on rough roads and can fall off the back",
+        "Save the trip at a gas station phone and carry on later, alone or with friends"
       ]
     },
     {
