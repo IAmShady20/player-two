@@ -4,19 +4,20 @@
       "id": "drivewhere",
       "name": "Where's Route 99",
       "tagline": "The highway is out there somewhere. One worn-out RV and up to four friends to find it.",
-      "version": "0.5.0",
-      "date": "2026-12-30T19:54:00",
+      "version": "0.6.0",
+      "date": "2026-12-31T12:09:00",
       "exe": "Where's Route 99.exe",
       "accent": "#F5A742",
-      "url": "https://github.com/IAmShady20/player-two/releases/download/drivewhere-0.5.0/Wheres-Route-99-0.5.0.zip",
-      "size": 372226839,
-      "sha256": "233fdebc3e3392de34c487eb658da248f9981412b68a704fdff4bda7f701c0e7",
+      "url": "https://github.com/IAmShady20/player-two/releases/download/drivewhere-0.6.0/Wheres-Route-99-0.6.0.zip",
+      "size": 374274667,
+      "sha256": "6058f0b7bf5409ec9b58ac86c3257640beb1b527cf3714fe7870047c2f90f61b",
       "notes": [
-        "Passengers have jobs: read the map, tune the radio, hold the cargo",
-        "A paper map you all share: clues are written on it and you circle the way to take",
-        "A radio with two music stations and a road report that warns what is ahead",
-        "Cargo works loose on rough roads and can fall off the back",
-        "Save the trip at a gas station phone and carry on later, alone or with friends"
+        "Different places on every trip: open hills, a desert and a deep forest, in a new order each time",
+        "Dry Creek, a ghost town with things left behind",
+        "An old bridge, narrow and high",
+        "One more phone late in the trip, so a bad ending costs less",
+        "A sharper picture, with a setting if your computer needs it faster",
+        "Fixed: whoever carried on a saved trip started far away from the RV"
       ]
     },
     {
