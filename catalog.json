@@ -4,21 +4,20 @@
       "id": "drivewhere",
       "name": "Where's Route 99",
       "tagline": "The highway is out there somewhere. One worn-out RV and up to four friends to find it.",
-      "version": "0.8.0",
-      "date": "2027-01-01T21:00:00",
+      "version": "0.10.0",
+      "date": "2027-01-01T22:23:00",
       "exe": "Where's Route 99.exe",
       "accent": "#F5A742",
-      "url": "https://github.com/IAmShady20/player-two/releases/download/drivewhere-0.8.0/Wheres-Route-99-0.8.0.zip",
-      "size": 376468707,
-      "sha256": "1a9874aa23b4039d3fba60fd86c48b06704f18128d7978795f146959eb59bb63",
+      "url": "https://github.com/IAmShady20/player-two/releases/download/drivewhere-0.10.0/Wheres-Route-99-0.10.0.zip",
+      "size": 385894975,
+      "sha256": "c38ccf71e18b083dcdc7f668855e25a8bdc75f512c2e5924f0867d502d065c22",
       "notes": [
-        "One last choice before Route 99: the old mine, where the roof comes down behind you, or the foggy valley with deep mud",
-        "There is a crate of gold in the mine, if you dare to stop for it",
-        "Find parts and fit them to the RV: a bigger fuel tank, mud tires, a light bar and a better radiator",
-        "Paint the RV, or give it bull horns, fuzzy dice and a plastic flamingo",
-        "Trips start with a quick fade, without a freeze, and Drive alone is first in the menu",
-        "Swap scrap metal for a good part at the gas stations",
-        "A diner and fireworks are waiting at Route 99"
+        "New sounds for almost everything: engine, horn, tires on road, dirt and mud, rain, thunder, doors and the winch",
+        "Cows moo, deer run off loudly, crickets at night, and the desert and the woods sound different",
+        "The old mine rumbles and crashes when the roof comes down",
+        "Two real radio stations: Dusty Strings (country) and Night Owl Blues, with six songs and a host on each",
+        "The road report is spoken now, and callers tell you about the next split",
+        "Fireworks and menus have sounds too"
       ]
     },
     {
