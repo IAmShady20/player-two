@@ -24,18 +24,22 @@
     {
       "id": "zoomzone",
       "name": "Zoom Zone",
-      "tagline": "Kart racing for up to four friends, with computer drivers in the other seats.",
-      "version": "0.1.0",
-      "date": "2026-12-25T15:14:00",
+      "tagline": "Ten racers on hoverboards, skates and bikes, each with one signature move. Up to four players.",
+      "version": "0.6.0",
+      "date": "2027-01-01T17:45:00",
       "exe": "Zoom Zone.exe",
-      "accent": "#FF6FAE",
-      "url": "https://github.com/IAmShady20/player-two/releases/download/zoomzone-0.1.0/Zoom-Zone-0.1.0.zip",
-      "size": 1008072815,
-      "sha256": "83fc32d4f44e5af436da652f91a1c2d233a51993aeb588cee0eb2374c4513c87",
+      "accent": "#C8F53C",
+      "url": "https://github.com/IAmShady20/player-two/releases/download/zoomzone-0.6.0/Zoom-Zone-0.6.0.zip",
+      "size": 820074402,
+      "sha256": "baef98d64d416614d8d45133879a5e64dadc99118d4c3a0be5605f408849aca3",
       "notes": [
-        "Two tracks: Skyblossom Canopy and Lantern Bay",
-        "Six drivers in three weight classes",
-        "Race online with a five-letter room code"
+        "A new game: hoverboards, skates and bikes instead of karts",
+        "Ten new racers, each with one signature move",
+        "Two new courses by day and by night: Breakwater and Snowline",
+        "Grand Prix, knockout, time trial and online races for up to four",
+        "New menus, new music, and settings for picture, sound and keys",
+        "Test this PC measures your computer and suggests the best settings",
+        "To race together, everybody needs this version"
       ]
     }
   ],
