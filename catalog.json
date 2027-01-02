@@ -4,20 +4,19 @@
       "id": "drivewhere",
       "name": "Where's Route 99",
       "tagline": "The highway is out there somewhere. One worn-out RV and up to four friends to find it.",
-      "version": "0.6.0",
-      "date": "2026-12-31T12:09:00",
+      "version": "0.7.0",
+      "date": "2027-01-01T18:20:00",
       "exe": "Where's Route 99.exe",
       "accent": "#F5A742",
-      "url": "https://github.com/IAmShady20/player-two/releases/download/drivewhere-0.6.0/Wheres-Route-99-0.6.0.zip",
-      "size": 374274667,
-      "sha256": "6058f0b7bf5409ec9b58ac86c3257640beb1b527cf3714fe7870047c2f90f61b",
+      "url": "https://github.com/IAmShady20/player-two/releases/download/drivewhere-0.7.0/Wheres-Route-99-0.7.0.zip",
+      "size": 374605348,
+      "sha256": "884f8a470c7d4f8e12ecafc9242d70e3e4b857d6180613439bf2c7ebea2f2709",
       "notes": [
-        "Different places on every trip: open hills, a desert and a deep forest, in a new order each time",
-        "Dry Creek, a ghost town with things left behind",
-        "An old bridge, narrow and high",
-        "One more phone late in the trip, so a bad ending costs less",
-        "A sharper picture, with a setting if your computer needs it faster",
-        "Fixed: whoever carried on a saved trip started far away from the RV"
+        "Animals wander onto the road. Deer run from the horn, cows do not care",
+        "Other cars to pass or avoid, and not everybody drives well",
+        "Hitchhikers who know the way, or only say so. Check their story on the map",
+        "Notice boards can be torn, bare or painted over with a lie, so compare what you hear",
+        "The map keeps every clue: boards, radio and passengers"
       ]
     },
     {
