@@ -11,7 +11,7 @@ Games I made to play with friends, on Windows 10 or 11.
 ## The games
 
 - **Where's Route 99**: The highway is out there somewhere. One worn-out RV and up to four friends to find it.
-- **Zoom Zone**: Kart racing for up to four friends, with computer drivers in the other seats.
+- **Zoom Zone**: Ten racers on hoverboards, skates and bikes, each with one signature move. Up to four players.
 
 ## Why does Windows show a warning?
 
